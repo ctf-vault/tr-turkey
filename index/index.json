@@ -1,4 +1,531 @@
 {
-  "competitions": [],
+  "competitions": [
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "3kCTF 2020",
+          "path": "competitions/3kctf/2020",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "uncategorized",
+                  "id": "3kctf-2020-main-uncategorized-001",
+                  "name": "babym1ps",
+                  "path": "competitions/3kctf/2020/rounds/main/uncategorized/001-babym1ps",
+                  "slug": "001-babym1ps"
+                },
+                {
+                  "category": "uncategorized",
+                  "id": "3kctf-2020-main-uncategorized-002",
+                  "name": "base_jumper",
+                  "path": "competitions/3kctf/2020/rounds/main/uncategorized/002-base-jumper",
+                  "slug": "002-base-jumper"
+                },
+                {
+                  "category": "uncategorized",
+                  "id": "3kctf-2020-main-uncategorized-003",
+                  "name": "big_houses",
+                  "path": "competitions/3kctf/2020/rounds/main/uncategorized/003-big-houses",
+                  "slug": "003-big-houses"
+                },
+                {
+                  "category": "uncategorized",
+                  "id": "3kctf-2020-main-uncategorized-004",
+                  "name": "faker",
+                  "path": "competitions/3kctf/2020/rounds/main/uncategorized/004-faker",
+                  "slug": "004-faker"
+                },
+                {
+                  "category": "uncategorized",
+                  "id": "3kctf-2020-main-uncategorized-005",
+                  "name": "linker",
+                  "path": "competitions/3kctf/2020/rounds/main/uncategorized/005-linker",
+                  "slug": "005-linker"
+                },
+                {
+                  "category": "uncategorized",
+                  "id": "3kctf-2020-main-uncategorized-006",
+                  "name": "linker_revenge",
+                  "path": "competitions/3kctf/2020/rounds/main/uncategorized/006-linker-revenge",
+                  "slug": "006-linker-revenge"
+                },
+                {
+                  "category": "uncategorized",
+                  "id": "3kctf-2020-main-uncategorized-007",
+                  "name": "one_and_a_half_man",
+                  "path": "competitions/3kctf/2020/rounds/main/uncategorized/007-one-and-a-half-man",
+                  "slug": "007-one-and-a-half-man"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/3kctf/2020/rounds/main"
+            }
+          ],
+          "year": 2020
+        },
+        {
+          "divisions": [],
+          "name": "3kCTF 2021",
+          "path": "competitions/3kctf/2021",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "crypto",
+                  "id": "3kctf-2021-main-crypto-001",
+                  "name": "ASR",
+                  "path": "competitions/3kctf/2021/rounds/main/crypto/001-asr",
+                  "slug": "001-asr"
+                },
+                {
+                  "category": "crypto",
+                  "id": "3kctf-2021-main-crypto-002",
+                  "name": "Digital",
+                  "path": "competitions/3kctf/2021/rounds/main/crypto/002-digital",
+                  "slug": "002-digital"
+                },
+                {
+                  "category": "crypto",
+                  "id": "3kctf-2021-main-crypto-003",
+                  "name": "SMS",
+                  "path": "competitions/3kctf/2021/rounds/main/crypto/003-sms",
+                  "slug": "003-sms"
+                },
+                {
+                  "category": "crypto",
+                  "id": "3kctf-2021-main-crypto-004",
+                  "name": "crypto_warmup",
+                  "path": "competitions/3kctf/2021/rounds/main/crypto/004-crypto-warmup",
+                  "slug": "004-crypto-warmup"
+                },
+                {
+                  "category": "crypto",
+                  "id": "3kctf-2021-main-crypto-005",
+                  "name": "secure_roots",
+                  "path": "competitions/3kctf/2021/rounds/main/crypto/005-secure-roots",
+                  "slug": "005-secure-roots"
+                },
+                {
+                  "category": "pwn",
+                  "id": "3kctf-2021-main-pwn-001",
+                  "name": "Handvm",
+                  "path": "competitions/3kctf/2021/rounds/main/pwn/001-handvm",
+                  "slug": "001-handvm"
+                },
+                {
+                  "category": "pwn",
+                  "id": "3kctf-2021-main-pwn-002",
+                  "name": "babyrtos",
+                  "path": "competitions/3kctf/2021/rounds/main/pwn/002-babyrtos",
+                  "slug": "002-babyrtos"
+                },
+                {
+                  "category": "pwn",
+                  "id": "3kctf-2021-main-pwn-003",
+                  "name": "echo",
+                  "path": "competitions/3kctf/2021/rounds/main/pwn/003-echo",
+                  "slug": "003-echo"
+                },
+                {
+                  "category": "pwn",
+                  "id": "3kctf-2021-main-pwn-004",
+                  "name": "iterrun",
+                  "path": "competitions/3kctf/2021/rounds/main/pwn/004-iterrun",
+                  "slug": "004-iterrun"
+                },
+                {
+                  "category": "pwn",
+                  "id": "3kctf-2021-main-pwn-005",
+                  "name": "klibrary",
+                  "path": "competitions/3kctf/2021/rounds/main/pwn/005-klibrary",
+                  "slug": "005-klibrary"
+                },
+                {
+                  "category": "pwn",
+                  "id": "3kctf-2021-main-pwn-006",
+                  "name": "masterc",
+                  "path": "competitions/3kctf/2021/rounds/main/pwn/006-masterc",
+                  "slug": "006-masterc"
+                },
+                {
+                  "category": "pwn",
+                  "id": "3kctf-2021-main-pwn-007",
+                  "name": "stdout",
+                  "path": "competitions/3kctf/2021/rounds/main/pwn/007-stdout",
+                  "slug": "007-stdout"
+                },
+                {
+                  "category": "pwn",
+                  "id": "3kctf-2021-main-pwn-008",
+                  "name": "telnet",
+                  "path": "competitions/3kctf/2021/rounds/main/pwn/008-telnet",
+                  "slug": "008-telnet"
+                },
+                {
+                  "category": "rev",
+                  "id": "3kctf-2021-main-rev-001",
+                  "name": "Crackme",
+                  "path": "competitions/3kctf/2021/rounds/main/rev/001-crackme",
+                  "slug": "001-crackme"
+                },
+                {
+                  "category": "rev",
+                  "id": "3kctf-2021-main-rev-002",
+                  "name": "Layers",
+                  "path": "competitions/3kctf/2021/rounds/main/rev/002-layers",
+                  "slug": "002-layers"
+                },
+                {
+                  "category": "rev",
+                  "id": "3kctf-2021-main-rev-003",
+                  "name": "Microscopic_Revenge",
+                  "path": "competitions/3kctf/2021/rounds/main/rev/003-microscopic-revenge",
+                  "slug": "003-microscopic-revenge"
+                },
+                {
+                  "category": "rev",
+                  "id": "3kctf-2021-main-rev-004",
+                  "name": "Password_Manager",
+                  "path": "competitions/3kctf/2021/rounds/main/rev/004-password-manager",
+                  "slug": "004-password-manager"
+                },
+                {
+                  "category": "web",
+                  "id": "3kctf-2021-main-web-001",
+                  "name": "3K_SIGNER",
+                  "path": "competitions/3kctf/2021/rounds/main/web/001-3k-signer",
+                  "slug": "001-3k-signer"
+                },
+                {
+                  "category": "web",
+                  "id": "3kctf-2021-main-web-002",
+                  "name": "Emoji",
+                  "path": "competitions/3kctf/2021/rounds/main/web/002-emoji",
+                  "slug": "002-emoji"
+                },
+                {
+                  "category": "web",
+                  "id": "3kctf-2021-main-web-003",
+                  "name": "Imposter",
+                  "path": "competitions/3kctf/2021/rounds/main/web/003-imposter",
+                  "slug": "003-imposter"
+                },
+                {
+                  "category": "web",
+                  "id": "3kctf-2021-main-web-004",
+                  "name": "online_compiler",
+                  "path": "competitions/3kctf/2021/rounds/main/web/004-online-compiler",
+                  "slug": "004-online-compiler"
+                },
+                {
+                  "category": "web",
+                  "id": "3kctf-2021-main-web-005",
+                  "name": "pawnshop",
+                  "path": "competitions/3kctf/2021/rounds/main/web/005-pawnshop",
+                  "slug": "005-pawnshop"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/3kctf/2021/rounds/main"
+            }
+          ],
+          "year": 2021
+        }
+      ],
+      "id": "3kctf",
+      "name": "3kCTF",
+      "path": "competitions/3kctf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "E0F 2026",
+          "path": "competitions/e0f/2026",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "rev",
+                  "id": "e0f-2026-main-rev-001",
+                  "name": "Bit_Garden",
+                  "path": "competitions/e0f/2026/rounds/main/rev/001-bit-garden",
+                  "slug": "001-bit-garden"
+                },
+                {
+                  "category": "rev",
+                  "id": "e0f-2026-main-rev-002",
+                  "name": "Black_Thunk",
+                  "path": "competitions/e0f/2026/rounds/main/rev/002-black-thunk",
+                  "slug": "002-black-thunk"
+                },
+                {
+                  "category": "rev",
+                  "id": "e0f-2026-main-rev-003",
+                  "name": "Braided_Reality",
+                  "path": "competitions/e0f/2026/rounds/main/rev/003-braided-reality",
+                  "slug": "003-braided-reality"
+                },
+                {
+                  "category": "rev",
+                  "id": "e0f-2026-main-rev-004",
+                  "name": "Exit_Interview",
+                  "path": "competitions/e0f/2026/rounds/main/rev/004-exit-interview",
+                  "slug": "004-exit-interview"
+                },
+                {
+                  "category": "rev",
+                  "id": "e0f-2026-main-rev-005",
+                  "name": "Gopher_Carousel",
+                  "path": "competitions/e0f/2026/rounds/main/rev/005-gopher-carousel",
+                  "slug": "005-gopher-carousel"
+                },
+                {
+                  "category": "rev",
+                  "id": "e0f-2026-main-rev-006",
+                  "name": "Hensel_and_Gretel",
+                  "path": "competitions/e0f/2026/rounds/main/rev/006-hensel-and-gretel",
+                  "slug": "006-hensel-and-gretel"
+                },
+                {
+                  "category": "rev",
+                  "id": "e0f-2026-main-rev-007",
+                  "name": "NaN_Penguin_Cipher",
+                  "path": "competitions/e0f/2026/rounds/main/rev/007-nan-penguin-cipher",
+                  "slug": "007-nan-penguin-cipher"
+                },
+                {
+                  "category": "rev",
+                  "id": "e0f-2026-main-rev-008",
+                  "name": "Neon_Casuality",
+                  "path": "competitions/e0f/2026/rounds/main/rev/008-neon-casuality",
+                  "slug": "008-neon-casuality"
+                },
+                {
+                  "category": "rev",
+                  "id": "e0f-2026-main-rev-009",
+                  "name": "Parallex_Engine",
+                  "path": "competitions/e0f/2026/rounds/main/rev/009-parallex-engine",
+                  "slug": "009-parallex-engine"
+                },
+                {
+                  "category": "rev",
+                  "id": "e0f-2026-main-rev-010",
+                  "name": "Phant0m_C4llb4ck",
+                  "path": "competitions/e0f/2026/rounds/main/rev/010-phant0m-c4llb4ck",
+                  "slug": "010-phant0m-c4llb4ck"
+                },
+                {
+                  "category": "rev",
+                  "id": "e0f-2026-main-rev-011",
+                  "name": "Return_to_Sender",
+                  "path": "competitions/e0f/2026/rounds/main/rev/011-return-to-sender",
+                  "slug": "011-return-to-sender"
+                },
+                {
+                  "category": "rev",
+                  "id": "e0f-2026-main-rev-012",
+                  "name": "Snake_Oil_Bytecode",
+                  "path": "competitions/e0f/2026/rounds/main/rev/012-snake-oil-bytecode",
+                  "slug": "012-snake-oil-bytecode"
+                },
+                {
+                  "category": "rev",
+                  "id": "e0f-2026-main-rev-013",
+                  "name": "Token_Curtain",
+                  "path": "competitions/e0f/2026/rounds/main/rev/013-token-curtain",
+                  "slug": "013-token-curtain"
+                },
+                {
+                  "category": "rev",
+                  "id": "e0f-2026-main-rev-014",
+                  "name": "Unwind_Me_Maybe",
+                  "path": "competitions/e0f/2026/rounds/main/rev/014-unwind-me-maybe",
+                  "slug": "014-unwind-me-maybe"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/e0f/2026/rounds/main"
+            }
+          ],
+          "year": 2026
+        }
+      ],
+      "id": "e0f",
+      "name": "E0F",
+      "path": "competitions/e0f"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "HASBLCTF 2026",
+          "path": "competitions/hasblctf/2026",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "crypto",
+                  "id": "hasblctf-2026-main-crypto-001",
+                  "name": "V_ery_I_nteresting_EnC_ryption",
+                  "path": "competitions/hasblctf/2026/rounds/main/crypto/001-v-ery-i-nteresting-enc-ryption",
+                  "slug": "001-v-ery-i-nteresting-enc-ryption"
+                },
+                {
+                  "category": "crypto",
+                  "id": "hasblctf-2026-main-crypto-002",
+                  "name": "baby_counting_fingers",
+                  "path": "competitions/hasblctf/2026/rounds/main/crypto/002-baby-counting-fingers",
+                  "slug": "002-baby-counting-fingers"
+                },
+                {
+                  "category": "crypto",
+                  "id": "hasblctf-2026-main-crypto-003",
+                  "name": "baby_learns_obfuscation",
+                  "path": "competitions/hasblctf/2026/rounds/main/crypto/003-baby-learns-obfuscation",
+                  "slug": "003-baby-learns-obfuscation"
+                },
+                {
+                  "category": "crypto",
+                  "id": "hasblctf-2026-main-crypto-004",
+                  "name": "baby_learns_walking_in_the_code",
+                  "path": "competitions/hasblctf/2026/rounds/main/crypto/004-baby-learns-walking-in-the-code",
+                  "slug": "004-baby-learns-walking-in-the-code"
+                },
+                {
+                  "category": "crypto",
+                  "id": "hasblctf-2026-main-crypto-005",
+                  "name": "head_team",
+                  "path": "competitions/hasblctf/2026/rounds/main/crypto/005-head-team",
+                  "slug": "005-head-team"
+                },
+                {
+                  "category": "crypto",
+                  "id": "hasblctf-2026-main-crypto-006",
+                  "name": "script_kiddie",
+                  "path": "competitions/hasblctf/2026/rounds/main/crypto/006-script-kiddie",
+                  "slug": "006-script-kiddie"
+                },
+                {
+                  "category": "forensics",
+                  "id": "hasblctf-2026-main-forensics-001",
+                  "name": "Digits",
+                  "path": "competitions/hasblctf/2026/rounds/main/forensics/001-digits",
+                  "slug": "001-digits"
+                },
+                {
+                  "category": "forensics",
+                  "id": "hasblctf-2026-main-forensics-002",
+                  "name": "Logo",
+                  "path": "competitions/hasblctf/2026/rounds/main/forensics/002-logo",
+                  "slug": "002-logo"
+                },
+                {
+                  "category": "forensics",
+                  "id": "hasblctf-2026-main-forensics-003",
+                  "name": "Quick_Response",
+                  "path": "competitions/hasblctf/2026/rounds/main/forensics/003-quick-response",
+                  "slug": "003-quick-response"
+                },
+                {
+                  "category": "forensics",
+                  "id": "hasblctf-2026-main-forensics-004",
+                  "name": "The_Magic_of_Magic_Numbers",
+                  "path": "competitions/hasblctf/2026/rounds/main/forensics/004-the-magic-of-magic-numbers",
+                  "slug": "004-the-magic-of-magic-numbers"
+                },
+                {
+                  "category": "forensics",
+                  "id": "hasblctf-2026-main-forensics-005",
+                  "name": "our_sweet_cat_Pamuk",
+                  "path": "competitions/hasblctf/2026/rounds/main/forensics/005-our-sweet-cat-pamuk",
+                  "slug": "005-our-sweet-cat-pamuk"
+                },
+                {
+                  "category": "pwn",
+                  "id": "hasblctf-2026-main-pwn-001",
+                  "name": "baby_bufferoverflow",
+                  "path": "competitions/hasblctf/2026/rounds/main/pwn/001-baby-bufferoverflow",
+                  "slug": "001-baby-bufferoverflow"
+                },
+                {
+                  "category": "pwn",
+                  "id": "hasblctf-2026-main-pwn-002",
+                  "name": "baby_shellcoder",
+                  "path": "competitions/hasblctf/2026/rounds/main/pwn/002-baby-shellcoder",
+                  "slug": "002-baby-shellcoder"
+                },
+                {
+                  "category": "pwn",
+                  "id": "hasblctf-2026-main-pwn-003",
+                  "name": "candy_shop",
+                  "path": "competitions/hasblctf/2026/rounds/main/pwn/003-candy-shop",
+                  "slug": "003-candy-shop"
+                },
+                {
+                  "category": "pwn",
+                  "id": "hasblctf-2026-main-pwn-004",
+                  "name": "jumper",
+                  "path": "competitions/hasblctf/2026/rounds/main/pwn/004-jumper",
+                  "slug": "004-jumper"
+                },
+                {
+                  "category": "pwn",
+                  "id": "hasblctf-2026-main-pwn-005",
+                  "name": "padawan_pwn",
+                  "path": "competitions/hasblctf/2026/rounds/main/pwn/005-padawan-pwn",
+                  "slug": "005-padawan-pwn"
+                },
+                {
+                  "category": "rev",
+                  "id": "hasblctf-2026-main-rev-001",
+                  "name": "DebugMe",
+                  "path": "competitions/hasblctf/2026/rounds/main/rev/001-debugme",
+                  "slug": "001-debugme"
+                },
+                {
+                  "category": "rev",
+                  "id": "hasblctf-2026-main-rev-002",
+                  "name": "PamukTheCat",
+                  "path": "competitions/hasblctf/2026/rounds/main/rev/002-pamukthecat",
+                  "slug": "002-pamukthecat"
+                },
+                {
+                  "category": "rev",
+                  "id": "hasblctf-2026-main-rev-003",
+                  "name": "Pr0t0c0l1337",
+                  "path": "competitions/hasblctf/2026/rounds/main/rev/003-pr0t0c0l1337",
+                  "slug": "003-pr0t0c0l1337"
+                },
+                {
+                  "category": "rev",
+                  "id": "hasblctf-2026-main-rev-004",
+                  "name": "baby_go",
+                  "path": "competitions/hasblctf/2026/rounds/main/rev/004-baby-go",
+                  "slug": "004-baby-go"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/hasblctf/2026/rounds/main"
+            }
+          ],
+          "year": 2026
+        }
+      ],
+      "id": "hasblctf",
+      "name": "HASBLCTF",
+      "path": "competitions/hasblctf"
+    }
+  ],
   "schema_version": "1.0"
 }
