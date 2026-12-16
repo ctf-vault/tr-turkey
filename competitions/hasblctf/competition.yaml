@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: hasblctf
+name: HASBLCTF
+country: TR
+organizer:
+  name: ExploitsFromHeaven1337
+  website: null
+website: https://www.hasblctf.tech/
+description: HASBLCTF is a capture-the-flag competition organised by ExploitsFromHeaven1337. The archive contains 1 edition(s), from 2026 to 2026.
+metadata:
+  established_year: 2026
+  recurring: false
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1601/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3301
+  url: https://ctftime.org/event/3301/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/HASBLCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country manually reviewed and corrected.

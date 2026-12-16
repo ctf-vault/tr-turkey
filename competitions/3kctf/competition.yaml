@@ -1,0 +1,34 @@
+schema_version: '1.0'
+id: 3kctf
+name: 3kCTF
+country: TR
+organizer:
+  name: the3000
+  website: null
+website: https://ctf.the3000.org/
+description: 3kCTF is a capture-the-flag competition organised by the3000. The archive contains 2 edition(s), from 2020 to 2021.
+metadata:
+  established_year: 2020
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/477/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1077
+  url: https://ctftime.org/event/1077/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1317
+  url: https://ctftime.org/event/1317/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/3kCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country manually reviewed and corrected.

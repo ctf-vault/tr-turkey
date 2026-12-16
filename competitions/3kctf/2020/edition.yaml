@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: 3kctf-2020
+competition_id: 3kctf
+year: 2020
+name: 3kCTF 2020
+status: completed
+verification: verified
+dates:
+  start: '2020-07-24'
+  end: '2020-07-25'
+statistics:
+  participant_count: 116
+  challenge_count: null
+references:
+- title: CTFtime event 1077
+  url: https://ctftime.org/event/1077/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/3kCTF/2020
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

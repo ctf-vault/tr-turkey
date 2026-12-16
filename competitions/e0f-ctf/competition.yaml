@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: e0f-ctf
+name: E0F
+country: TR
+organizer:
+  name: Group 0x1A
+  website: null
+website: https://ctf.e0f.team/
+description: E0F is a capture-the-flag competition organised by Group 0x1A. The archive contains 1 edition(s), from 2026 to 2026.
+metadata:
+  established_year: 2026
+  recurring: false
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1478/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3400
+  url: https://ctftime.org/event/3400/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/E0F
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
